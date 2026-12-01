@@ -10834,5 +10834,41 @@
     "order_date": "2026-11-18",
     "fuel_type": "기존연료",
     "remarks": "1. 상기 최근 매출액은 2025년말 연결재무제표 기준이며, 계약금액과 최근 매출액은 각각 억 원 미만 단위에서 반올림했습니다. \n \n2. 상기 계약금액은 2026-11-18 일자 매매기준환율인 1USD = 1,338.80원을 적용하여 계산한 금액입니다. \n \n3. 상기 계약기간 및 최종 정산금액은 공사 진행 과정에서 변경될 수 있습니다."
+  },
+  {
+    "rcept_no": "20261201800134",
+    "corp_code": "439260",
+    "corp_name": "대한조선",
+    "rcept_dt": "20261201",
+    "contract_name": "원유운반선(157,000 DWT) 2척",
+    "contract_amount_krw": 2508,
+    "revenue_ratio_pct": 20.42,
+    "ship_type": "VLCC",
+    "vessel_count": 2,
+    "per_vessel_price_krw": 1254,
+    "counterparty": "오세아니아 지역 선주",
+    "delivery_start": "2026-11",
+    "delivery_end": "2030-07",
+    "order_date": "2026-11-30",
+    "fuel_type": "기존연료",
+    "remarks": "- 상기 2항의 계약금액은 계약일의 최초 매매기준율(1,341.10원/$)을 적용하여 환산된 \n\n          \n          기준이며, 계약금액과 최근매출액은 억원 미만에서 각각 반올림했습니다. \n \n- 상기 2항의 최근매출액은 2025년 연결재무제표 기준입니다. \n \n- 상기 5항의 계약기간 종료일은 인도일 기준이며, 공사진행 상황에 따라 변동될 수 \n\n          \n          있습니다."
+  },
+  {
+    "rcept_no": "20261201800196",
+    "corp_code": "010140",
+    "corp_name": "삼성중공업",
+    "rcept_dt": "20261201",
+    "contract_name": "LNG운반선 1척",
+    "contract_amount_krw": 3326,
+    "revenue_ratio_pct": 3.1,
+    "ship_type": "LNG운반선",
+    "vessel_count": 1,
+    "per_vessel_price_krw": 3326,
+    "counterparty": "오세아니아 지역 선주",
+    "delivery_start": "2026-11",
+    "delivery_end": "2029-08",
+    "order_date": "2026-11-30",
+    "fuel_type": "LNG",
+    "remarks": "1. 상기 2항의 계약금액은 계약일의 매매기준환율(@1,341.1원/$)을 적용했으며, 계약금액과 최근매출액은 억원 미만에서 반올림했습니다. \n \n2. 상기 2항의 최근매출액은 '25년 연결재무제표 기준입니다. \n \n3. 상기 5항의 계약 종료일은 인도일 기준이며, 공사 진행 상황에 따라 변동될 수 있습니다."
   }
 ]
